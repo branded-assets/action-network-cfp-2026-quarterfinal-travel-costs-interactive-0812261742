@@ -1,0 +1,124 @@
+<!-- Action Network | CFP 2026 quarterfinal travel costs. Self-contained: paste into a custom HTML block. -->
+<div class="anq" id="anq-root">
+<style>
+.anq{--g:#0a8f4a;--gd:#066a36;--gb:#21c16b;--mint:#e8f5ee;--ink:#0f1a14;--mute:#5b6b62;--line:#d5dfd9;--w:#fff;
+ max-width:880px;margin:24px auto;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--w);border:1px solid var(--line);border-radius:6px;overflow:hidden;line-height:1.35}
+.anq *{box-sizing:border-box}
+.anq-head{background:var(--g);color:#fff;padding:18px 20px 16px}
+.anq-head h3{margin:0;font-size:22px;font-weight:800;letter-spacing:-.01em;color:#fff}
+.anq-head p{margin:4px 0 0;font-size:14px;opacity:.92}
+.anq-ctl{display:flex;flex-wrap:wrap;gap:12px 20px;padding:14px 20px;border-bottom:1px solid var(--line);background:var(--mint)}
+.anq-grp{display:flex;flex-direction:column;gap:5px}
+.anq-grp>span{font-size:12px;font-weight:700;color:var(--mute)}
+.anq-seg{display:inline-flex;border:1px solid var(--gd);border-radius:5px;overflow:hidden;background:#fff}
+.anq button{font:inherit;cursor:pointer}
+.anq-seg button{border:0;background:#fff;color:var(--gd);padding:7px 12px;font-size:13px;font-weight:700}
+.anq-seg button+button{border-left:1px solid var(--gd)}
+.anq-seg button[aria-pressed=true]{background:var(--gd);color:#fff}
+.anq button:focus-visible{outline:3px solid #ffbf2f;outline-offset:1px}
+.anq-sum{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+.anq-sum div{padding:12px 20px;border-right:1px solid var(--line)}
+.anq-sum div:last-child{border-right:0}
+.anq-sum small{display:block;font-size:12px;color:var(--mute);font-weight:700}
+.anq-sum b{display:block;font-size:20px;font-variant-numeric:tabular-nums}
+.anq-sum em{font-style:normal;font-size:13px;color:var(--mute)}
+.anq-scroll{overflow-x:auto}
+.anq table{width:100%;min-width:700px;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.anq th{background:var(--gd);color:#fff;text-align:right;padding:9px 10px;font-size:13px;white-space:nowrap}
+.anq th:first-child,.anq td:first-child{text-align:left}
+.anq td{padding:0;border-bottom:1px solid var(--line);text-align:right}
+.anq td>*{padding:10px}
+.anq td:first-child{position:sticky;left:0;background:#fff;z-index:1}
+.anq tr.grp td{background:var(--mint);font-weight:800;text-align:left;padding:9px 10px;color:var(--gd)}
+.anq tr.grp td:first-child{position:static}
+.anq .nm{display:flex;align-items:center;gap:8px;width:100%;border:0;background:transparent;text-align:left;font-weight:700;color:var(--ink);padding:10px}
+.anq .nm:hover{background:var(--mint)}
+.anq .rk{display:inline-block;min-width:22px;color:var(--mute);font-weight:700}
+.anq .tag{font-size:11px;font-weight:700;background:var(--mint);color:var(--gd);border-radius:3px;padding:2px 6px}
+.anq .chev{margin-left:auto;transition:transform .15s;color:var(--mute);font-size:11px}
+.anq .nm[aria-expanded=true] .chev{transform:rotate(90deg)}
+.anq td.tot{font-weight:800;position:relative;min-width:150px}
+.anq td.tot>span{display:block;position:relative;z-index:1}
+.anq td.tot i{position:absolute;left:0;top:0;bottom:0;background:#cfeedd;z-index:0;transition:width .25s}
+.anq tr.det td{background:#fafcfb;text-align:left;padding:12px 14px 14px;border-bottom:1px solid var(--line)}
+.anq tr.det td:first-child{position:static}
+.anq tr.det td>*{padding:0}
+.anq tr.det .leg{padding:0;margin-top:8px}
+.anq .bar{display:flex;height:22px;border-radius:4px;overflow:hidden;border:1px solid var(--line)}
+.anq .bar span{display:block;height:100%}
+.anq .leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font-size:12.5px;color:var(--ink)}
+.anq .leg b{font-weight:700}
+.anq .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;border:1px solid rgba(0,0,0,.15)}
+.anq-foot{padding:12px 20px 14px;font-size:12.5px;color:var(--mute);border-top:1px solid var(--line)}
+.anq-foot p{margin:0 0 6px}
+.anq-brand{display:flex;align-items:center;gap:6px;font-weight:900;letter-spacing:.04em;color:var(--ink);font-size:13px;margin-top:8px}
+@media (max-width:600px){.anq table{min-width:0}.anq th:nth-child(2),.anq th:nth-child(n+4):not(:last-child),.anq tr:not(.det):not(.grp) td:nth-child(2),.anq tr:not(.det):not(.grp) td:nth-child(n+4):not(:last-child){display:none}.anq td.tot{min-width:100px}.anq .nm{padding:10px 6px;flex-wrap:wrap;gap:3px 6px}.anq table{font-size:13px}.anq th{padding:9px 6px}.anq td:first-child{max-width:55vw}.anq-sum{grid-template-columns:1fr}.anq-sum div{border-right:0;border-bottom:1px solid var(--line)}.anq-head h3{font-size:19px}}
+@media (prefers-reduced-motion:reduce){.anq *{transition:none!important}}
+</style>
+<div class="anq-head"><h3>Quarterfinal trips: weekend for two</h3><p>Cost to attend each College Football Playoff quarterfinal. Applies only if the team advances.</p></div>
+<div class="anq-ctl">
+ <div class="anq-grp"><span>Ticket price used</span><div class="anq-seg" data-k="basis"><button type="button" data-v="median" aria-pressed="true">Median ticket</button><button type="button" data-v="average" aria-pressed="false">Average ticket</button></div></div>
+ <div class="anq-grp"><span>View</span><div class="anq-seg" data-k="view"><button type="button" data-v="bowl" aria-pressed="true">By bowl</button><button type="button" data-v="rank" aria-pressed="false">Ranked</button></div></div>
+ <div class="anq-grp"><span>Bowl</span><div class="anq-seg" data-k="filter"><button type="button" data-v="all" aria-pressed="true">All</button><button type="button" data-v="fiesta" aria-pressed="false">Fiesta</button><button type="button" data-v="cotton" aria-pressed="false">Cotton</button><button type="button" data-v="peach" aria-pressed="false">Peach</button><button type="button" data-v="rose" aria-pressed="false">Rose</button></div></div>
+</div>
+<div class="anq-sum" id="anq-sum" aria-live="polite"></div>
+<div class="anq-scroll"><table><thead><tr><th scope="col">Fan base</th><th scope="col">Tickets</th><th scope="col">Flights</th><th scope="col">Hotel</th><th scope="col">Car</th><th scope="col">Food</th><th scope="col">Total</th></tr></thead><tbody id="anq-body"></tbody></table></div>
+<div class="anq-foot">
+ <p id="anq-note"></p>
+ <p>Two people, two nights (arrive the night before the game, leave the day after). Flights, tickets and food cover both travelers; the hotel room and rental car are shared. Ticket and hotel prices are the same for every team at a bowl, so differences between fan bases at the same game come from flights. Select a fan base to see its full cost breakdown, including tickets, hotel, car and food.</p>
+ <p>Prices collected December 7, 2026 from Google Flights, Kayak, Booking.com, Airbnb, Numbeo and Vivid Seats. Parking, fuel and checked bags are not included.</p>
+ <div class="anq-brand" aria-label="Action Network"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="#0a8f4a"/><path d="M4.8 9.3l2.7 2.7 5.2-5.6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>ACTION NETWORK</div>
+</div>
+<script>
+(function(){
+var DATA=[{"team": "Notre Dame", "bowl": "cotton", "hotel": 392.43, "flight": 2167.57, "tixMed": 1138, "tixAvg": 1877.58, "car": 185.27, "food": 369}, {"team": "Wake Forest", "bowl": "rose", "hotel": 707.0, "flight": 2243.76, "tixMed": 602, "tixAvg": 912.08, "car": 267.96, "food": 396}, {"team": "Miami", "bowl": "fiesta", "hotel": 411.37, "flight": 1584.54, "tixMed": 1078, "tixAvg": 1417.94, "car": 307.51, "food": 360}, {"team": "Iowa", "bowl": "cotton", "hotel": 392.43, "flight": 1629.13, "tixMed": 1138, "tixAvg": 1877.58, "car": 185.27, "food": 369}, {"team": "BYU", "bowl": "peach", "hotel": 540.94, "flight": 1552.29, "tixMed": 790, "tixAvg": 1276.8, "car": 221.31, "food": 522}, {"team": "Utah", "bowl": "fiesta", "hotel": 411.37, "flight": 1454.38, "tixMed": 1078, "tixAvg": 1417.94, "car": 307.51, "food": 360}, {"team": "Tennessee", "bowl": "cotton", "hotel": 392.43, "flight": 1268.34, "tixMed": 1138, "tixAvg": 1877.58, "car": 185.27, "food": 369}, {"team": "Texas Tech", "bowl": "fiesta", "hotel": 411.37, "flight": 1105.57, "tixMed": 1078, "tixAvg": 1417.94, "car": 307.51, "food": 360}, {"team": "Texas", "bowl": "rose", "hotel": 707.0, "flight": 1247.32, "tixMed": 602, "tixAvg": 912.08, "car": 267.96, "food": 396}, {"team": "Boise State", "bowl": "rose", "hotel": 707.0, "flight": 996.25, "tixMed": 602, "tixAvg": 912.08, "car": 267.96, "food": 396}, {"team": "Indiana", "bowl": "peach", "hotel": 540.94, "flight": 888.36, "tixMed": 790, "tixAvg": 1276.8, "car": 221.31, "food": 522}];
+var BOWLS={fiesta:'Fiesta Bowl, Glendale, Ariz. (Dec. 30)',cotton:'Cotton Bowl, Arlington, Texas (Jan. 1)',peach:'Peach Bowl, Atlanta (Jan. 1)',rose:'Rose Bowl, Pasadena, Calif. (Jan. 1)'};
+var SHORT={fiesta:'Fiesta',cotton:'Cotton',peach:'Peach',rose:'Rose'};
+var ORDER=['fiesta','cotton','peach','rose'];
+var COMP=[['tix','Tickets','#0a5c34'],['flight','Flights','#21c16b'],['hotel','Hotel','#8ed6ae'],['car','Car','#b9c4bd'],['food','Food','#e2eee7']];
+var root=document.getElementById('anq-root');
+var st={basis:'median',view:'bowl',filter:'all'};var open={};
+function m(n){return '$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function prep(){return DATA.map(function(r){var o={team:r.team,bowl:r.bowl,tix:st.basis==='median'?r.tixMed:r.tixAvg,flight:r.flight,hotel:r.hotel,car:r.car,food:r.food};o.total=Math.round((o.tix+o.flight+o.hotel+o.car+o.food)*100)/100;return o;});}
+function cols(){return window.matchMedia('(max-width:600px)').matches?3:7;}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function row(r,max,rank,hi,lo){
+ var key=r.team+'|'+r.bowl,isOpen=!!open[key],pct=Math.round(r.total/max*100);
+ var badge=r===hi?' <span class="tag">Highest</span>':(r===lo?' <span class="tag">Lowest</span>':'');
+ var h='<tr><td><button type="button" class="nm" data-key="'+esc(key)+'" aria-expanded="'+isOpen+'">'+(rank?'<span class="rk">'+rank+'</span>':'')+esc(r.team)+(rank?' <span class="tag">'+SHORT[r.bowl]+'</span>':'')+badge+'<span class="chev" aria-hidden="true">&#9654;</span></button></td>'+
+ '<td><div>'+m(r.tix)+'</div></td><td><div>'+m(r.flight)+'</div></td><td><div>'+m(r.hotel)+'</div></td><td><div>'+m(r.car)+'</div></td><td><div>'+m(r.food)+'</div></td>'+
+ '<td class="tot"><i style="width:'+pct+'%"></i><span>'+m(r.total)+'</span></td></tr>';
+ if(isOpen){
+  var bar='',leg='';
+  COMP.forEach(function(c){var v=r[c[0]],p=v/r.total*100;bar+='<span style="width:'+p+'%;background:'+c[2]+'" title="'+c[1]+' '+m(v)+'"></span>';leg+='<span><i class="sw" style="background:'+c[2]+'"></i>'+c[1]+' <b>'+Math.round(p)+'%</b> ('+m(v)+')</span>';});
+  h+='<tr class="det"><td colspan="'+cols()+'"><div class="bar" role="img" aria-label="Cost breakdown for '+esc(r.team)+'">'+bar+'</div><div class="leg">'+leg+'</div></td></tr>';
+ }
+ return h;
+}
+function render(){
+ var all=prep(),max=Math.max.apply(null,all.map(function(r){return r.total;}));
+ var ranked=all.slice().sort(function(a,b){return b.total-a.total;});
+ var hi=ranked[0],lo=ranked[ranked.length-1];
+ var rk={};ranked.forEach(function(r,i){rk[r.team+'|'+r.bowl]=i+1;});
+ var vis=all.filter(function(r){return st.filter==='all'||r.bowl===st.filter;});
+ var h='';
+ if(st.view==='rank'){vis.sort(function(a,b){return b.total-a.total;}).forEach(function(r){h+=row(r,max,rk[r.team+'|'+r.bowl],hi,lo);});}
+ else{ORDER.forEach(function(b){var g=vis.filter(function(r){return r.bowl===b;}).sort(function(a,c){return c.total-a.total;});if(!g.length)return;h+='<tr class="grp"><td colspan="'+cols()+'">'+BOWLS[b]+'</td></tr>';g.forEach(function(r){h+=row(r,max,0,hi,lo);});});}
+ document.getElementById('anq-body').innerHTML=h;
+ document.getElementById('anq-sum').innerHTML=
+  '<div><small>Highest</small><b>'+m(hi.total)+'</b><em>'+esc(hi.team)+', '+SHORT[hi.bowl]+' Bowl</em></div>'+
+  '<div><small>Lowest</small><b>'+m(lo.total)+'</b><em>'+esc(lo.team)+', '+SHORT[lo.bowl]+' Bowl</em></div>'+
+  '<div><small>Difference</small><b>'+m(hi.total-lo.total)+'</b><em>Highest is '+(hi.total/lo.total).toFixed(2)+'x the lowest</em></div>';
+ document.getElementById('anq-note').textContent=st.basis==='median'?'Totals use the median ticket price at each game.':'Totals use the average ticket price at each game. Outliers were not removed, so a few expensive listings can move the average.';
+}
+root.addEventListener('click',function(e){
+ var b=e.target.closest('button');if(!b||!root.contains(b))return;
+ var seg=b.closest('.anq-seg');
+ if(seg){st[seg.getAttribute('data-k')]=b.getAttribute('data-v');[].forEach.call(seg.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',x===b);});render();return;}
+ var k=b.getAttribute('data-key');if(k){open[k]=!open[k];render();var again=root.querySelector('[data-key="'+k.replace(/"/g,'\\"')+'"]');if(again)again.focus();}
+});
+render();
+window.matchMedia('(max-width:600px)').addEventListener('change',render);
+})();
+</script>
+</div>
